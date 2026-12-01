@@ -6,4 +6,6 @@ CLOVAR bundles third-party command-line software (a Termux-built Android toolset
 
 **[CLOVAR 8.2.8 - source for GPL/LGPL/AGPL components](https://github.com/inZane404/CLOVAR/releases/tag/gpl-source-8.2.8)**
 
+**[CLOVAR 8.8.3 - source for the Blender and browser tool modules](https://github.com/inZane404/CLOVAR/releases/tag/gpl-source-8.8.3)** (Google Play edition; the main app's components are unchanged from 8.2.8)
+
 CLOVAR's own application code is separate from those components and is not open source.
